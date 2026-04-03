@@ -1,0 +1,2 @@
+-- data stage
+-- This mod adds no new prototypes; all logic is in control.lua (runtime stage).

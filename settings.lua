@@ -1,0 +1,1 @@
+-- mod settings (none defined — randomize is a per-entity toggle in the splitter GUI)

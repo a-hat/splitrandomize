@@ -1,0 +1,13 @@
+-- item prototype definitions
+
+-- data:extend({
+--   {
+--     type = "item",
+--     name = "fc-mod-example-item",
+--     icon = "__fc-mod__/graphics/icons/example-item.png",
+--     icon_size = 64,
+--     subgroup = "raw-material",
+--     order = "z[fc-mod-example-item]",
+--     stack_size = 50,
+--   }
+-- })

@@ -1,0 +1,19 @@
+-- technology prototype definitions
+
+-- data:extend({
+--   {
+--     type = "technology",
+--     name = "fc-mod-example-tech",
+--     icon = "__fc-mod__/graphics/technology/example-tech.png",
+--     icon_size = 256,
+--     prerequisites = { "automation" },
+--     unit = {
+--       count = 50,
+--       ingredients = { { "automation-science-pack", 1 } },
+--       time = 30,
+--     },
+--     effects = {
+--       { type = "unlock-recipe", recipe = "fc-mod-example-item" },
+--     },
+--   }
+-- })

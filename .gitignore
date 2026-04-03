@@ -1,0 +1,10 @@
+# Factorio mod release archives
+*.zip
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp

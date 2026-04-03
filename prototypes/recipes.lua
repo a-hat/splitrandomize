@@ -1,0 +1,16 @@
+-- recipe prototype definitions
+
+-- data:extend({
+--   {
+--     type = "recipe",
+--     name = "fc-mod-example-item",
+--     enabled = false,  -- unlocked via technology
+--     energy_required = 1,
+--     ingredients = {
+--       { type = "item", name = "iron-plate", amount = 1 },
+--     },
+--     results = {
+--       { type = "item", name = "fc-mod-example-item", amount = 1 },
+--     },
+--   }
+-- })
